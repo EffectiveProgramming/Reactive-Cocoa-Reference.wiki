@@ -2,5 +2,5 @@ Welcome to the Reactive-Cocoa-Reference wiki! These pages are intended to grow a
 
 ## Use Cases
 
-[0001-ToolbarItems](Toolbar Items)
+[Toolbar Items](0001-ToolbarItems)
 * If a user taps a UIBarButtonItem, then I want to push a new view controller onto the navigation stack.
